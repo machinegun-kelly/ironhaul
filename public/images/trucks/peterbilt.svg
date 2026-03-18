@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="750" viewBox="0 0 1200 750">
+  <rect width="1200" height="750" fill="#fff1f2"/>
+  <path d="M120 470 h430 c30 0 52 16 60 40 l26 78 h390 c28 0 50 22 50 50 v0 H120 v-168 Z" fill="#991b1b" opacity="0.14"/>
+  <path d="M235 392 h255 c34 0 60 18 70 44 l12 34 h-337 v-78 Z" fill="#ef4444" opacity="0.18"/>
+  <circle cx="370" cy="620" r="55" fill="#0b0f14"/>
+  <circle cx="370" cy="620" r="28" fill="#334155"/>
+  <circle cx="890" cy="620" r="55" fill="#0b0f14"/>
+  <circle cx="890" cy="620" r="28" fill="#334155"/>
+  <circle cx="1040" cy="620" r="55" fill="#0b0f14"/>
+  <circle cx="1040" cy="620" r="28" fill="#334155"/>
+  <text x="80" y="110" fill="#0b0f14" font-family="Arial, Helvetica, sans-serif" font-size="44" font-weight="800">Peterbilt</text>
+  <text x="80" y="160" fill="#475569" font-family="Arial, Helvetica, sans-serif" font-size="26" font-weight="700">579</text>
+</svg>
+

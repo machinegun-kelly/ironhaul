@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="750" viewBox="0 0 1200 750">
+  <rect width="1200" height="750" fill="#eff6ff"/>
+  <path d="M120 470 h430 c30 0 52 16 60 40 l26 78 h390 c28 0 50 22 50 50 v0 H120 v-168 Z" fill="#1e3a8a" opacity="0.12"/>
+  <path d="M240 390 h250 c34 0 60 18 70 44 l12 36 h-332 v-80 Z" fill="#0ea5e9" opacity="0.18"/>
+  <circle cx="370" cy="620" r="55" fill="#0b0f14"/>
+  <circle cx="370" cy="620" r="28" fill="#334155"/>
+  <circle cx="890" cy="620" r="55" fill="#0b0f14"/>
+  <circle cx="890" cy="620" r="28" fill="#334155"/>
+  <circle cx="1040" cy="620" r="55" fill="#0b0f14"/>
+  <circle cx="1040" cy="620" r="28" fill="#334155"/>
+  <text x="80" y="110" fill="#0b0f14" font-family="Arial, Helvetica, sans-serif" font-size="44" font-weight="800">Kenworth</text>
+  <text x="80" y="160" fill="#475569" font-family="Arial, Helvetica, sans-serif" font-size="26" font-weight="700">T680</text>
+</svg>
+

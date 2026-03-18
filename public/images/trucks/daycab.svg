@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="750" viewBox="0 0 1200 750">
+  <rect width="1200" height="750" fill="#f8fafc"/>
+  <path d="M120 470 h420 c30 0 52 16 60 40 l26 78 h450 c28 0 50 22 50 50 v0 H120 v-168 Z" fill="#64748b" opacity="0.18"/>
+  <path d="M245 398 h210 c34 0 60 18 70 44 l12 28 h-292 v-72 Z" fill="#94a3b8" opacity="0.24"/>
+  <circle cx="360" cy="620" r="55" fill="#0b0f14"/>
+  <circle cx="360" cy="620" r="28" fill="#334155"/>
+  <circle cx="930" cy="620" r="55" fill="#0b0f14"/>
+  <circle cx="930" cy="620" r="28" fill="#334155"/>
+  <circle cx="1090" cy="620" r="55" fill="#0b0f14"/>
+  <circle cx="1090" cy="620" r="28" fill="#334155"/>
+  <text x="80" y="110" fill="#0b0f14" font-family="Arial, Helvetica, sans-serif" font-size="44" font-weight="800">Freightliner</text>
+  <text x="80" y="160" fill="#475569" font-family="Arial, Helvetica, sans-serif" font-size="26" font-weight="700">Day Cab</text>
+</svg>
+

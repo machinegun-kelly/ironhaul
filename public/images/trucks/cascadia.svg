@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="750" viewBox="0 0 1200 750">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#eef2ff"/>
+      <stop offset="1" stop-color="#f8fafc"/>
+    </linearGradient>
+  </defs>
+  <rect width="1200" height="750" fill="url(#bg)"/>
+  <path d="M120 470 h420 c30 0 52 16 60 40 l26 78 h380 c28 0 50 22 50 50 v0 H120 v-168 Z" fill="#e5e7eb"/>
+  <path d="M220 390 h250 c34 0 60 18 70 44 l12 36 h-332 v-80 Z" fill="#cbd5e1"/>
+  <circle cx="360" cy="620" r="55" fill="#0b0f14"/>
+  <circle cx="360" cy="620" r="28" fill="#334155"/>
+  <circle cx="870" cy="620" r="55" fill="#0b0f14"/>
+  <circle cx="870" cy="620" r="28" fill="#334155"/>
+  <circle cx="1020" cy="620" r="55" fill="#0b0f14"/>
+  <circle cx="1020" cy="620" r="28" fill="#334155"/>
+  <text x="80" y="110" fill="#0b0f14" font-family="Arial, Helvetica, sans-serif" font-size="44" font-weight="800">Freightliner</text>
+  <text x="80" y="160" fill="#475569" font-family="Arial, Helvetica, sans-serif" font-size="26" font-weight="700">Cascadia</text>
+</svg>
+
